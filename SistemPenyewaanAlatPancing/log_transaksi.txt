@@ -1,0 +1,6 @@
+[2026-12-14 19:04:45] TRX-001 | Budi Santoso (AG01) | Daiwa Crossfire (Joran) | 2026-12-14 | 3 hari | Rp72000
+[2026-12-14 20:10:23] TRX-002 | Siti Aminah (AG02) | Paket Tackle Box (Aksesoris) | 2026-12-14 | 30 hari | Rp270000
+[2026-12-14 20:45:27] TRX-001 | SEWA | Budi Santoso | Shimano FX | 2026-12-14 | 3 hari | Rp85500
+[2026-12-14 20:46:01] TRX-001 | KEMBALI | 2026-12-14 | denda Rp0
+[2026-12-15 09:38:30] TRX-002 | SEWA | Siti Aminah | Daiwa Crossfire | 2026-12-15 | 15 hari | Rp342000
+[2026-12-15 09:39:05] TRX-002 | KEMBALI | 2026-12-15 | denda Rp0
