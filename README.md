@@ -1,4 +1,4 @@
-# Sistem Penyewaan Alat Pancing (Mancing Mania) — JavaFX MVC
+# Sistem Penyewaan Alat Pancing
 
 Aplikasi desktop untuk mengelola alat pancing, anggota, penyewaan, pengembalian, dan denda.
 Data disimpan dengan File I/O (`data_toko.dat`, `log_transaksi.txt`).
